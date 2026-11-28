@@ -1,0 +1,2 @@
+# Note
+Obsidian Sync Notes 
